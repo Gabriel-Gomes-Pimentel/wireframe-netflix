@@ -125,11 +125,13 @@ Estrutura do wireframe (na ordem em que aparece no scroll):
 
 ### 5.1. Nome do revisor
 
-[PREENCHER COM O NOME DA REVISORA]
+Fernanda Steiner
 
 ### 5.2. Feedback recebido
 
-[COLAR AQUI O COMENTÁRIO GERAL E A SUGESTÃO CONCRETA DE MELHORIA QUE A REVISORA ESCREVEU]
+O wireframe ficou muito bem estruturado e coerente com a descrição feita no documento. Dá pra entender claramente o fluxo da página, a hierarquia das seções e onde cada elemento está posicionado.
+O wireframe já usa bem os retângulos com “X” para representar imagens, o que é o padrão correto para baixa fidelidade. No entanto, o cabeçalho principal “Filmes, séries e muito mais, sem limites” está escrito com o texto real e em negrito, o que dá uma aparência de avançado em vez de esboço. Em wireframes de baixa fidelidade, o ideal seria substituir esse texto por um bloco cinza ou linhas simuladas, deixando claro que o conteúdo final ainda será definido. O mesmo vale para alguns labels como “Email” e “Vamos lá” no formulário poderiam ser representados só como retângulos com indicação de função. Assim o foco fica na estrutura e no posicionamento, não no conteúdo final.
+
 
 ### 5.3. Demonstração da melhoria (antes x depois da revisão)
 
