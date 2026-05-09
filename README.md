@@ -135,12 +135,10 @@ O wireframe já usa bem os retângulos com “X” para representar imagens, o q
 
 ### 5.3. Demonstração da melhoria (antes x depois da revisão)
 
-Antes da revisão:
-
-[DESCREVER OU PRINTAR COMO ESTAVA O TRABALHO ANTES DA SUGESTÃO]
-
 Depois da revisão:
 
-[DESCREVER OU PRINTAR O QUE FOI ALTERADO DEPOIS DO FEEDBACK, EXPLICANDO QUAL SUGESTÃO FOI APLICADA E POR QUE]
+Alterei o texto principal, substituindo-o por retângulos, assim como os campos de E-mail e o botão “Vamos lá”, simulando a ação de Enter. Essa alteração deixa o layout mais coerente com a proposta de um wireframe de baixa fidelidade.
+
+![Wireframe revisado com texto principal e campos de email representados por blocos cinza](./assets/wireframe-netflix-revisado.png)
 
 ---
